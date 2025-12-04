@@ -1,0 +1,5 @@
+{
+  "name": "Dịch Thuật Đa Năng AI",
+  "description": "Ứng dụng dịch thuật thông minh sử dụng Gemini 2.5 Flash. Hỗ trợ dịch văn bản, hình ảnh và file Word (.docx) sang nhiều ngôn ngữ khác nhau.",
+  "requestFramePermissions": []
+}
